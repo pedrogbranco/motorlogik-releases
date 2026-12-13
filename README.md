@@ -16,4 +16,4 @@ Site: https://me7ai.pedrobranco.pt
 
 Windows 10 and 11, 64-bit. The installers aren't code-signed yet, so Windows SmartScreen asks once: choose More info, then Run anyway.
 
-Free software under the GNU GPL 3.0, with no warranty. Not affiliated with Bosch, Audi, Volkswagen or Porsche.
+Free software under the GNU GPL 3.0, with no warranty. Source code: https://github.com/pedrogbranco/motorlogik Not affiliated with Bosch, Audi, Volkswagen or Porsche.

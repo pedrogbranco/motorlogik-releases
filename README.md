@@ -2,19 +2,21 @@
 
 Windows installers for Motorlogik, free map editors for Bosch engine computers in VAG cars.
 
-**Easiest: [Motorlogik Setup](https://github.com/pedrogbranco/motorlogik-releases/releases/download/setup-v0.1.0/Motorlogik-Setup-0.1.0.exe)** (200 KB). Tick the tools you want; it downloads each one from here, checks its SHA-256 and installs it.
+**Easiest: [Motorlogik Setup](https://github.com/pedrogbranco/motorlogik-releases/releases/download/setup-v0.1.1/Motorlogik-Setup-0.1.1.exe)** (200 KB). Tick the tools you want; it downloads each one from here, checks its SHA-256 and installs it.
 
 Or download one app per ECU family:
 
 | App | For | Release |
 |---|---|---|
-| Motorlogik ME7 | Bosch ME7.5 petrol | [me7-v0.1.5](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/me7-v0.1.5) |
-| Motorlogik EDC15 | Bosch EDC15 TDI (EDC15P/P+, EDC15V/VM) | [edc15-v0.1.0](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/edc15-v0.1.0) |
-| Motorlogik M3.8 | Bosch Motronic M3.8.x and M5.x petrol | [m38-v0.1.0](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/m38-v0.1.0) |
-| Motorlogik EDC16 | Bosch EDC16 TDI (U1, U31, U34, CP34) | [edc16-v0.1.0](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/edc16-v0.1.0) |
-| Motorlogik MED9 | Bosch MED9.1 and MED9.5 TFSI/FSI petrol | [med9-v0.1.0](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/med9-v0.1.0) |
+| Motorlogik ME7 | Bosch ME7.5 petrol | [me7-v0.1.6](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/me7-v0.1.6) |
+| Motorlogik EDC15 | Bosch EDC15 TDI (EDC15P/P+, EDC15V/VM) | [edc15-v0.1.1](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/edc15-v0.1.1) |
+| Motorlogik M3.8 | Bosch Motronic M3.8.x and M5.x petrol | [m38-v0.1.1](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/m38-v0.1.1) |
+| Motorlogik EDC16 | Bosch EDC16 TDI (U1, U31, U34, CP34) | [edc16-v0.1.1](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/edc16-v0.1.1) |
+| Motorlogik MED9 | Bosch MED9.1 and MED9.5 TFSI/FSI petrol | [med9-v0.1.1](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/med9-v0.1.1) |
 
 Site: https://me7ai.pedrobranco.pt
+
+Maps for more software: [community definitions](https://github.com/pedrogbranco/motorlogik-definitions), shared by users and never checked. Share your own from the app (Share this definition) or with an AI (the prepare_definition MCP tool).
 
 **Test versions. Use them at your own risk.** Tuning can damage an engine. Keep a full read of your original, try changes on a bench ECU first, and check every file in a second tool before you flash it. Only ME7 fixes checksums; the other apps save files with their old checksums, so correct them with a checksum tool for that ECU before flashing. Emissions changes can make a car illegal on public roads.
 

@@ -1,14 +1,18 @@
 # Motorlogik installers
 
-Windows installers for Motorlogik, free map editors for Bosch engine computers in VAG cars. One app per ECU family:
+Windows installers for Motorlogik, free map editors for Bosch engine computers in VAG cars.
+
+**Easiest: [Motorlogik Setup](https://github.com/pedrogbranco/motorlogik-releases/releases/download/setup-v0.1.0/Motorlogik-Setup-0.1.0.exe)** (200 KB). Tick the tools you want; it downloads each one from here, checks its SHA-256 and installs it.
+
+Or download one app per ECU family:
 
 | App | For | Release |
 |---|---|---|
+| Motorlogik ME7 | Bosch ME7.5 petrol | [me7-v0.1.5](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/me7-v0.1.5) |
 | Motorlogik EDC15 | Bosch EDC15 TDI (EDC15P/P+, EDC15V/VM) | [edc15-v0.1.0](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/edc15-v0.1.0) |
 | Motorlogik M3.8 | Bosch Motronic M3.8.x and M5.x petrol | [m38-v0.1.0](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/m38-v0.1.0) |
 | Motorlogik EDC16 | Bosch EDC16 TDI (U1, U31, U34, CP34) | [edc16-v0.1.0](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/edc16-v0.1.0) |
 | Motorlogik MED9 | Bosch MED9.1 and MED9.5 TFSI/FSI petrol | [med9-v0.1.0](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/med9-v0.1.0) |
-| ME7 AI | Bosch ME7.5 petrol | [me7-ai-releases](https://github.com/pedrogbranco/me7-ai-releases/releases) |
 
 Site: https://me7ai.pedrobranco.pt
 

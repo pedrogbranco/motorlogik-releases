@@ -14,7 +14,7 @@ Or download one app per ECU family:
 | Motorlogik EDC16 | Bosch EDC16 TDI (U1, U31, U34, CP34) | [edc16-v0.1.1](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/edc16-v0.1.1) |
 | Motorlogik MED9 | Bosch MED9.1 and MED9.5 TFSI/FSI petrol | [med9-v0.1.1](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/med9-v0.1.1) |
 
-Site: https://me7ai.pedrobranco.pt
+Site: https://motorlogik.pedrobranco.pt
 
 Maps for more software: [community definitions](https://github.com/pedrogbranco/motorlogik-definitions), shared by users and never checked. Share your own from the app (Share this definition) or with an AI (the prepare_definition MCP tool).
 

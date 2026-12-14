@@ -2,13 +2,13 @@
 
 Windows installers for Motorlogik, free map editors for Bosch engine computers in VAG cars.
 
-**Easiest: [Motorlogik Setup](https://github.com/pedrogbranco/motorlogik-releases/releases/download/setup-v0.1.1/Motorlogik-Setup-0.1.1.exe)** (200 KB). Tick the tools you want; it downloads each one from here, checks its SHA-256 and installs it.
+**Easiest: [Motorlogik Setup](https://github.com/pedrogbranco/motorlogik-releases/releases/download/setup-v0.1.2/Motorlogik-Setup-0.1.2.exe)** (200 KB). Tick the tools you want; it downloads each one from here, checks its SHA-256 and installs it.
 
 Or download one app per ECU family:
 
 | App | For | Release |
 |---|---|---|
-| Motorlogik ME7 | Bosch ME7.5 petrol | [me7-v0.1.6](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/me7-v0.1.6) |
+| Motorlogik ME7 | Bosch ME7.5 petrol | [me7-v0.1.7](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/me7-v0.1.7) |
 | Motorlogik EDC15 | Bosch EDC15 TDI (EDC15P/P+, EDC15V/VM) | [edc15-v0.1.1](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/edc15-v0.1.1) |
 | Motorlogik M3.8 | Bosch Motronic M3.8.x and M5.x petrol | [m38-v0.1.1](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/m38-v0.1.1) |
 | Motorlogik EDC16 | Bosch EDC16 TDI (U1, U31, U34, CP34) | [edc16-v0.1.1](https://github.com/pedrogbranco/motorlogik-releases/releases/tag/edc16-v0.1.1) |

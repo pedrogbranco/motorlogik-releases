@@ -1,5 +1,7 @@
 # Motorlogik installers
 
+> **Moved.** New releases are published with the source code, at **https://github.com/pedrogbranco/motorlogik/releases**. Get the newest Motorlogik Setup there. This repo is archived: its files stay here, so older downloads and Setup 0.1.3 keep working.
+
 Windows installers and Mac apps for Motorlogik, free map editors for Bosch engine computers in VAG cars.
 
 **Easiest: [Motorlogik Setup](https://github.com/pedrogbranco/motorlogik-releases/releases/download/setup-v0.1.3/Motorlogik-Setup-0.1.3.exe)** (200 KB). Tick the tools you want; it downloads each one from here, checks its SHA-256 and installs it.
